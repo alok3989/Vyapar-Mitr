@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #128c7e;
+  --color-whatsapp-bg: #e5ddd5;
+  --color-dashboard-bg: #f8fafc;
+  --color-chat-bg: #efeae2;
+  --color-message-sent: #dcf8c6;
+  --color-message-received: #ffffff;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply bg-dashboard-bg text-slate-800;
+  }
+}
